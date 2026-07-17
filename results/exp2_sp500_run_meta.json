@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "python_version": "3.12.13 (main, May  8 2026, 22:41:31) [GCC 14.2.0]",
+  "torch_version": "2.13.0+cu130",
+  "cuda_available": false,
+  "platform": "Linux-6.6.138.1-1.azl3-x86_64-with-glibc2.41",
+  "timestamp": "2026-07-17T06:34:43.845546",
+  "tie_handling": "strict_greater_than",
+  "directional_loss_assumption": "BCE_on_horizon_endpoint_direction",
+  "bootstrap_block_size_rule": "max(1, int(T^(1/3)))",
+  "bootstrap_n_iterations": 1000,
+  "mcnemar_mode": "exact_when_discordant_lt_25_else_continuity_corrected",
+  "dm_hac_lag_rule": "min(h-1, floor(1.5 * T^(1/3)))",
+  "normalization": "log_price_zscore_leakage_free",
+  "fold_date_semantics": "half_open_intervals",
+  "experiment": "EXP2_RQ2",
+  "universe": "sp500",
+  "n_sectors": 11,
+  "dm_primary_horizon": 128,
+  "dm_exploratory_horizons": [
+    8,
+    32
+  ],
+  "n_folds": 3,
+  "n_seen_tickers": 40,
+  "n_holdout_tickers": 10,
+  "max_train_windows_per_ticker": 30,
+  "n_epochs": 5,
+  "context_len": 64
+}

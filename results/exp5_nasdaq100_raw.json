@@ -1,0 +1,285 @@
+{
+  "universe": "nasdaq100",
+  "seen_tickers": [
+    "NAS003",
+    "NAS005",
+    "NAS006",
+    "NAS009",
+    "NAS010",
+    "NAS018",
+    "NAS019",
+    "NAS020",
+    "NAS021",
+    "NAS026"
+  ],
+  "holdout_tickers": [
+    "NAS007",
+    "NAS016",
+    "NAS024",
+    "NAS025",
+    "NAS029"
+  ],
+  "horizons": [
+    8,
+    32,
+    64,
+    128
+  ],
+  "fold": {
+    "train_start": "2014-01-01",
+    "train_end": "2023-01-01",
+    "val_start": "2023-01-01",
+    "val_end": "2024-01-01",
+    "test_start": "2024-01-01",
+    "test_end": "2024-12-31"
+  },
+  "agg_test": {
+    "8": {
+      "n_windows": 30,
+      "acc_model": 0.4,
+      "acc_au": 0.43333333333333335,
+      "excess_acc": -0.033333333333333326,
+      "balanced_acc": 0.45248868778280543,
+      "mcc": -0.15695698526580626,
+      "mcnemar": {
+        "statistic": 1.0,
+        "p_value": 1.0,
+        "b": 1,
+        "c": 2,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": -0.13333333333333333,
+        "upper": 0.06666666666666667,
+        "point_estimate": -0.03333333333333333,
+        "block_size": 3.0
+      },
+      "split": "test"
+    },
+    "32": {
+      "n_windows": 30,
+      "acc_model": 0.6333333333333333,
+      "acc_au": 0.5333333333333333,
+      "excess_acc": 0.09999999999999998,
+      "balanced_acc": 0.6116071428571428,
+      "mcc": 0.2988071523335984,
+      "mcnemar": {
+        "statistic": 1.0,
+        "p_value": 0.375,
+        "b": 4,
+        "c": 1,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": -0.03333333333333333,
+        "upper": 0.23333333333333334,
+        "point_estimate": 0.1,
+        "block_size": 3.0
+      },
+      "split": "test"
+    },
+    "64": {
+      "n_windows": 30,
+      "acc_model": 0.3333333333333333,
+      "acc_au": 0.3,
+      "excess_acc": 0.033333333333333326,
+      "balanced_acc": 0.5238095238095238,
+      "mcc": 0.12156613477096617,
+      "mcnemar": {
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "b": 1,
+        "c": 0,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": 0.0,
+        "upper": 0.1,
+        "point_estimate": 0.03333333333333333,
+        "block_size": 3.0
+      },
+      "split": "test"
+    },
+    "128": {
+      "n_windows": 30,
+      "acc_model": 0.43333333333333335,
+      "acc_au": 0.4,
+      "excess_acc": 0.033333333333333326,
+      "balanced_acc": 0.45833333333333337,
+      "mcc": -0.08471737420873575,
+      "mcnemar": {
+        "statistic": 5.0,
+        "p_value": 1.0,
+        "b": 6,
+        "c": 5,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": -0.26749999999999924,
+        "upper": 0.3333333333333333,
+        "point_estimate": 0.03333333333333333,
+        "block_size": 3.0
+      },
+      "split": "test"
+    }
+  },
+  "agg_val": {
+    "8": {
+      "n_windows": 65,
+      "acc_model": 0.4461538461538462,
+      "acc_au": 0.4461538461538462,
+      "excess_acc": 0.0,
+      "balanced_acc": 0.47988505747126436,
+      "mcc": -0.0515430938406223,
+      "mcnemar": {
+        "statistic": 6.0,
+        "p_value": 1.0,
+        "b": 6,
+        "c": 6,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": -0.12307692307692308,
+        "upper": 0.13846153846153847,
+        "point_estimate": 0.0,
+        "block_size": 4.0
+      },
+      "split": "val"
+    },
+    "32": {
+      "n_windows": 65,
+      "acc_model": 0.5538461538461539,
+      "acc_au": 0.47692307692307695,
+      "excess_acc": 0.07692307692307693,
+      "balanced_acc": 0.5664136622390892,
+      "mcc": 0.15746248411159178,
+      "mcnemar": {
+        "statistic": 5.0,
+        "p_value": 0.30175781249999994,
+        "b": 10,
+        "c": 5,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": -0.06153846153846154,
+        "upper": 0.2153846153846154,
+        "point_estimate": 0.07692307692307693,
+        "block_size": 4.0
+      },
+      "split": "val"
+    },
+    "64": {
+      "n_windows": 65,
+      "acc_model": 0.46153846153846156,
+      "acc_au": 0.4153846153846154,
+      "excess_acc": 0.046153846153846156,
+      "balanced_acc": 0.5394736842105263,
+      "mcc": 0.18541926977182405,
+      "mcnemar": {
+        "statistic": 0.0,
+        "p_value": 0.25,
+        "b": 3,
+        "c": 0,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": 0.0,
+        "upper": 0.1076923076923077,
+        "point_estimate": 0.046153846153846156,
+        "block_size": 4.0
+      },
+      "split": "val"
+    },
+    "128": {
+      "n_windows": 65,
+      "acc_model": 0.7076923076923077,
+      "acc_au": 0.38461538461538464,
+      "excess_acc": 0.3230769230769231,
+      "balanced_acc": 0.71,
+      "mcc": 0.40987803063838396,
+      "mcnemar": {
+        "statistic": 7.0,
+        "p_value": 0.0005082604475319386,
+        "b": 28,
+        "c": 7,
+        "exact": true
+      },
+      "bootstrap_ci": {
+        "lower": 0.09230769230769231,
+        "upper": 0.5384615384615384,
+        "point_estimate": 0.3230769230769231,
+        "block_size": 4.0
+      },
+      "split": "val"
+    }
+  },
+  "legacy_table": [
+    {
+      "split": "test",
+      "horizon": 8,
+      "acc_model": 0.4,
+      "acc_au": 0.4333,
+      "excess_acc": -0.0333,
+      "mcnemar_p": 1.0
+    },
+    {
+      "split": "val",
+      "horizon": 8,
+      "acc_model": 0.4462,
+      "acc_au": 0.4462,
+      "excess_acc": 0.0,
+      "mcnemar_p": 1.0
+    },
+    {
+      "split": "test",
+      "horizon": 32,
+      "acc_model": 0.6333,
+      "acc_au": 0.5333,
+      "excess_acc": 0.1,
+      "mcnemar_p": 0.375
+    },
+    {
+      "split": "val",
+      "horizon": 32,
+      "acc_model": 0.5538,
+      "acc_au": 0.4769,
+      "excess_acc": 0.0769,
+      "mcnemar_p": 0.3018
+    },
+    {
+      "split": "test",
+      "horizon": 64,
+      "acc_model": 0.3333,
+      "acc_au": 0.3,
+      "excess_acc": 0.0333,
+      "mcnemar_p": 1.0
+    },
+    {
+      "split": "val",
+      "horizon": 64,
+      "acc_model": 0.4615,
+      "acc_au": 0.4154,
+      "excess_acc": 0.0462,
+      "mcnemar_p": 0.25
+    },
+    {
+      "split": "test",
+      "horizon": 128,
+      "acc_model": 0.4333,
+      "acc_au": 0.4,
+      "excess_acc": 0.0333,
+      "mcnemar_p": 1.0
+    },
+    {
+      "split": "val",
+      "horizon": 128,
+      "acc_model": 0.7077,
+      "acc_au": 0.3846,
+      "excess_acc": 0.3231,
+      "mcnemar_p": 0.0005
+    }
+  ],
+  "n_train_windows": 300,
+  "n_val_windows": 65,
+  "n_test_windows": 30
+}
